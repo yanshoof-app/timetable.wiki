@@ -1,1 +1,2 @@
-Welcome to the timetable wiki!
+- [] Study group map utilities
+- [] Valtio utility - study group and study group map
